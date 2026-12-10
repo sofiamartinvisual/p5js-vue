@@ -4,11 +4,13 @@ import EjemploUno from '../EjemploUno.vue'
 import EjemploDos from '../EjemploDos.vue'
 import PlantillaBase from '../PlantillaBase.vue'
 import EjemploTres from '../EjemploTres.vue'
+import EjemploCuatro from '../EjemploCuatro.vue'
 
 export const links = [
     { name: 'Ejemplo 1', to: "ejemplo-1", component: EjemploUno },
     { name: 'Ejemplo 2', to: "ejemplo-2", component: EjemploDos },
     { name: 'Ejemplo 3', to: "ejemplo-3", component: EjemploTres },
+     { name: 'Ejemplo 4', to: "ejemplo-4", component: EjemploCuatro },
     { name: 'Plantilla Base', to: "plantilla", component: PlantillaBase },
     
 ]
