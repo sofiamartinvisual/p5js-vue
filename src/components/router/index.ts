@@ -3,12 +3,14 @@ import Dashboard from '../Dashboard.vue'
 import EjemploUno from '../EjemploUno.vue'
 import EjemploDos from '../EjemploDos.vue'
 import PlantillaBase from '../PlantillaBase.vue'
+import EjemploTres from '../EjemploTres.vue'
 
 export const links = [
     { name: 'Ejemplo 1', to: "ejemplo-1", component: EjemploUno },
     { name: 'Ejemplo 2', to: "ejemplo-2", component: EjemploDos },
+    { name: 'Ejemplo 3', to: "ejemplo-3", component: EjemploTres },
     { name: 'Plantilla Base', to: "plantilla", component: PlantillaBase },
-
+    
 ]
 
 export const router = createRouter({

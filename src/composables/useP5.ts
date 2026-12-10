@@ -3,13 +3,13 @@ import { onMounted, onUnmounted, ref } from "vue"
 
 export const useP5 = (sketchFn: (p: p5) => void) => {
 
-    const continents = ref<HTMLDivElement | null >()
+    const continens = ref<HTMLDivElement | null >()
 
     let instans: p5 | null = null
 
     onMounted(() => {
-        if (continents.value) {
-            instans = new p5(sketchFn, continents.value)
+        if (continens.value) {
+            instans = new p5(sketchFn, continens.value)
         }
     })
 
@@ -18,6 +18,6 @@ export const useP5 = (sketchFn: (p: p5) => void) => {
     })
 
     return {
-      continents  
+      continens  
     }
 }

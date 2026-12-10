@@ -5,7 +5,7 @@ import { useP5 } from '../composables/useP5';
 import { onMounted } from 'vue';
 
 
-const { continents: continens } = useP5((p: p5) => {
+const { continens: continens } = useP5((p: p5) => {
 
 
   p.setup = () => {

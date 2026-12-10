@@ -6,7 +6,7 @@ import p5 from 'p5';
 
 const incrementum = ref<number>(6);
 
-const { continents } = useP5((p: p5) => {
+const { continens } = useP5((p: p5) => {
 
     let positionX: number;
     let prevIncrementum = 6
@@ -45,17 +45,17 @@ const { continents } = useP5((p: p5) => {
 });
 
 onMounted(() => {
-    console.log(continents.value?.clientWidth);
+    console.log(continens.value?.clientWidth);
 
-    if (continents.value) {
-        continents.value.style.boxShadow = '2px 2px 10px rgba(0, 0, 0, 0.15)';
+    if (continens.value) {
+        continens.value.style.boxShadow = '2px 2px 10px rgba(0, 0, 0, 0.15)';
     }
 });
 </script>
 
 <template>
     <div class="flex justify-center mt-6">
-        <div ref="continents" class="w-fit"></div>
+        <div ref="continens" class="w-fit"></div>
     </div>
 
     <div class="flex justify-center mt-6 items-center gap-4">
